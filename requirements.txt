@@ -1,0 +1,14 @@
+numpy
+pandas
+torch
+gymnasium
+minigrid
+pygame-ce
+matplotlib
+seaborn
+plotly
+kaleido
+imageio
+pillow
+jupyter
+ipykernel
